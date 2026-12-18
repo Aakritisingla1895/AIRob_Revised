@@ -1,0 +1,17 @@
+numpy==1.26.4
+tensorflow==2.15.1
+keras==2.15.0
+pygame==2.6.1
+pymunk==6.6.0
+pandas==1.5.3
+matplotlib==3.8.4
+opencv-python==4.10.0.84
+Pillow==10.4.0
+torch==2.4.1
+torchvision==0.19.1
+scipy==1.11.4
+jupyter
+pyspark==3.5.3
+
+scikit-learn==1.4.2
+tqdm==4.66.5

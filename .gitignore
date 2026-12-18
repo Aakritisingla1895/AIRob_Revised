@@ -1,0 +1,11 @@
+# Exclude datasets
+datasets/
+berk_data/
+driving_dataset/
+
+# Exclude ZIP archives
+*.zip
+
+# Python temporary files
+__pycache__/
+.ipynb_checkpoints/
